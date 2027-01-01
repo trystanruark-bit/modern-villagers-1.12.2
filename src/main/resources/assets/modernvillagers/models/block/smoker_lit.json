@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "modernvillagers:blocks/smoker_front_lit",
+    "down": "modernvillagers:blocks/smoker_bottom",
+    "up": "modernvillagers:blocks/smoker_top",
+    "north": "modernvillagers:blocks/smoker_front_lit",
+    "south": "modernvillagers:blocks/smoker_side",
+    "east": "modernvillagers:blocks/smoker_side",
+    "west": "modernvillagers:blocks/smoker_side"
+  }
+}

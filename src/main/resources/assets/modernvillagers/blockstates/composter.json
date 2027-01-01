@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "level=0": {"model": "modernvillagers:composter"},
+    "level=1": {"model": "modernvillagers:composter_1"},
+    "level=2": {"model": "modernvillagers:composter_2"},
+    "level=3": {"model": "modernvillagers:composter_3"},
+    "level=4": {"model": "modernvillagers:composter_4"},
+    "level=5": {"model": "modernvillagers:composter_5"},
+    "level=6": {"model": "modernvillagers:composter_6"},
+    "level=7": {"model": "modernvillagers:composter_7"},
+    "level=8": {"model": "modernvillagers:composter_8"}
+  }
+}

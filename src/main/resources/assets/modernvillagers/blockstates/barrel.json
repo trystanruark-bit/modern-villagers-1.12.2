@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "modernvillagers:barrel"
+                                      },
+                     "facing=south":  {
+                                          "model":  "modernvillagers:barrel",
+                                          "y":  180
+                                      },
+                     "facing=east":  {
+                                         "model":  "modernvillagers:barrel",
+                                         "y":  90
+                                     },
+                     "facing=west":  {
+                                         "model":  "modernvillagers:barrel",
+                                         "y":  270
+                                     }
+                 }
+}

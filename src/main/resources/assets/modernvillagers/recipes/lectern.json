@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:wooden_slab",
+                          "data":  32767
+                      },
+                "B":  {
+                          "item":  "minecraft:bookshelf"
+                      }
+            },
+    "pattern":  [
+                    "SSS",
+                    " B ",
+                    " S "
+                ],
+    "result":  {
+                   "item":  "modernvillagers:lectern"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

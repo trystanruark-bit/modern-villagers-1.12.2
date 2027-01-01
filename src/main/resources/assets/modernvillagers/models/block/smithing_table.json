@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "modernvillagers:blocks/smithing_table_front",
+    "down": "modernvillagers:blocks/smithing_table_bottom",
+    "up": "modernvillagers:blocks/smithing_table_top",
+    "north": "modernvillagers:blocks/smithing_table_front",
+    "south": "modernvillagers:blocks/smithing_table_front",
+    "east": "modernvillagers:blocks/smithing_table_side",
+    "west": "modernvillagers:blocks/smithing_table_side"
+  }
+}

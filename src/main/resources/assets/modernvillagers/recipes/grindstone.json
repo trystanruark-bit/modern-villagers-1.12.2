@@ -1,0 +1,23 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      },
+                "S":  {
+                          "item":  "minecraft:stone_slab",
+                          "data":  0
+                      },
+                "I":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "pattern":  [
+                    "ISI",
+                    "W W"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:grindstone"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "modernvillagers:stonecutter"
+                                      },
+                     "facing=south":  {
+                                          "model":  "modernvillagers:stonecutter",
+                                          "y":  180
+                                      },
+                     "facing=east":  {
+                                         "model":  "modernvillagers:stonecutter",
+                                         "y":  90
+                                     },
+                     "facing=west":  {
+                                         "model":  "modernvillagers:stonecutter",
+                                         "y":  270
+                                     }
+                 }
+}

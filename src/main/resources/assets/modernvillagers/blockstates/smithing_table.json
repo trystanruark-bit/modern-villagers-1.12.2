@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "modernvillagers:smithing_table"
+                                      },
+                     "facing=south":  {
+                                          "model":  "modernvillagers:smithing_table",
+                                          "y":  180
+                                      },
+                     "facing=east":  {
+                                         "model":  "modernvillagers:smithing_table",
+                                         "y":  90
+                                     },
+                     "facing=west":  {
+                                         "model":  "modernvillagers:smithing_table",
+                                         "y":  270
+                                     }
+                 }
+}

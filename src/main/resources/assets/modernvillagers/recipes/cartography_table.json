@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      },
+                "P":  {
+                          "item":  "minecraft:paper"
+                      }
+            },
+    "pattern":  [
+                    "PP",
+                    "WW",
+                    "WW"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:cartography_table"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

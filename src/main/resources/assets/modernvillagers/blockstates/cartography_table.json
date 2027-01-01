@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "modernvillagers:cartography_table"
+                                      },
+                     "facing=south":  {
+                                          "model":  "modernvillagers:cartography_table",
+                                          "y":  180
+                                      },
+                     "facing=east":  {
+                                         "model":  "modernvillagers:cartography_table",
+                                         "y":  90
+                                     },
+                     "facing=west":  {
+                                         "model":  "modernvillagers:cartography_table",
+                                         "y":  270
+                                     }
+                 }
+}

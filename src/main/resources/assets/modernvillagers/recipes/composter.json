@@ -1,0 +1,17 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:wooden_slab",
+                          "data":  32767
+                      }
+            },
+    "pattern":  [
+                    "S S",
+                    "S S",
+                    "SSS"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:composter"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

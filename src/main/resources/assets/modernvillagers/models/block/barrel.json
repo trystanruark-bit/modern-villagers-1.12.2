@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "modernvillagers:blocks/barrel_bottom",
+    "side": "modernvillagers:blocks/barrel_side",
+    "top": "modernvillagers:blocks/barrel_top"
+  }
+}

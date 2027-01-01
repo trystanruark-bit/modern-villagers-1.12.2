@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "modernvillagers:blocks/cartography_table_side3",
+    "down": "minecraft:blocks/planks_big_oak",
+    "up": "modernvillagers:blocks/cartography_table_top",
+    "north": "modernvillagers:blocks/cartography_table_side3",
+    "south": "modernvillagers:blocks/cartography_table_side1",
+    "east": "modernvillagers:blocks/cartography_table_side3",
+    "west": "modernvillagers:blocks/cartography_table_side2"
+  }
+}

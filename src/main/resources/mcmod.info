@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "modernvillagers",
+    "name": "Modern Villagers",
+    "description": "Backports 1.14-1.20.1 Village & Pillage villager trading, functional workstations, bed-based breeding, daily schedules, zombie curing discounts, layered outfits, and village retrofitting to Minecraft 1.12.2.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["ModernVillagers"],
+    "credits": "Inspired by Minecraft 1.14+ Village & Pillage mechanics.",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

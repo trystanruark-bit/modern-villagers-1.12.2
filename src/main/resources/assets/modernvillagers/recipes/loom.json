@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      },
+                "S":  {
+                          "item":  "minecraft:string"
+                      }
+            },
+    "pattern":  [
+                    "SS",
+                    "WW"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:loom"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

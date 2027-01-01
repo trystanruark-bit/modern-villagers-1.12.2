@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:furnace"
+                      },
+                "L":  {
+                          "item":  "minecraft:log",
+                          "data":  32767
+                      }
+            },
+    "pattern":  [
+                    " L ",
+                    "LFL",
+                    " L "
+                ],
+    "result":  {
+                   "item":  "modernvillagers:smoker"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

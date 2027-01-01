@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      },
+                "F":  {
+                          "item":  "minecraft:flint"
+                      }
+            },
+    "pattern":  [
+                    "FF",
+                    "WW",
+                    "WW"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:fletching_table"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

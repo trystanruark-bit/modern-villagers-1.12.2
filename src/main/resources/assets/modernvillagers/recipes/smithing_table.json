@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      },
+                "I":  {
+                          "item":  "minecraft:iron_ingot"
+                      }
+            },
+    "pattern":  [
+                    "II",
+                    "WW",
+                    "WW"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:smithing_table"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

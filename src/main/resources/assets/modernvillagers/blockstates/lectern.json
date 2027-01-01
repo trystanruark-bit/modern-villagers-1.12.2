@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,has_book=false": {"model": "modernvillagers:lectern"},
+    "facing=south,has_book=false": {"model": "modernvillagers:lectern", "y": 180},
+    "facing=west,has_book=false":  {"model": "modernvillagers:lectern", "y": 270},
+    "facing=east,has_book=false":  {"model": "modernvillagers:lectern", "y": 90},
+    "facing=north,has_book=true":  {"model": "modernvillagers:lectern_book"},
+    "facing=south,has_book=true":  {"model": "modernvillagers:lectern_book", "y": 180},
+    "facing=west,has_book=true":   {"model": "modernvillagers:lectern_book", "y": 270},
+    "facing=east,has_book=true":   {"model": "modernvillagers:lectern_book", "y": 90}
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "modernvillagers:loom"
+                                      },
+                     "facing=south":  {
+                                          "model":  "modernvillagers:loom",
+                                          "y":  180
+                                      },
+                     "facing=east":  {
+                                         "model":  "modernvillagers:loom",
+                                         "y":  90
+                                     },
+                     "facing=west":  {
+                                         "model":  "modernvillagers:loom",
+                                         "y":  270
+                                     }
+                 }
+}

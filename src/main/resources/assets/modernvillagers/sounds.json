@@ -1,0 +1,227 @@
+{
+  "block.bell.use": {
+    "subtitle": "Bell rings",
+    "sounds": [
+      "modernvillagers:block/bell/bell_use01",
+      "modernvillagers:block/bell/bell_use02"
+    ]
+  },
+  "block.barrel.open": {
+    "subtitle": "Barrel opens",
+    "sounds": [
+      "modernvillagers:block/barrel/open1",
+      "modernvillagers:block/barrel/open2"
+    ]
+  },
+  "block.barrel.close": {
+    "subtitle": "Barrel closes",
+    "sounds": [
+      "modernvillagers:block/barrel/close"
+    ]
+  },
+  "block.composter.fill": {
+    "subtitle": "Composter filled",
+    "sounds": [
+      "modernvillagers:block/composter/fill1",
+      "modernvillagers:block/composter/fill2",
+      "modernvillagers:block/composter/fill3",
+      "modernvillagers:block/composter/fill4"
+    ]
+  },
+  "block.composter.fill_success": {
+    "subtitle": "Composter composts",
+    "sounds": [
+      "modernvillagers:block/composter/fill_success1",
+      "modernvillagers:block/composter/fill_success2",
+      "modernvillagers:block/composter/fill_success3",
+      "modernvillagers:block/composter/fill_success4"
+    ]
+  },
+  "block.composter.ready": {
+    "subtitle": "Composter ready",
+    "sounds": [
+      "modernvillagers:block/composter/ready1",
+      "modernvillagers:block/composter/ready2",
+      "modernvillagers:block/composter/ready3",
+      "modernvillagers:block/composter/ready4"
+    ]
+  },
+  "block.composter.empty": {
+    "subtitle": "Composter emptied",
+    "sounds": [
+      "modernvillagers:block/composter/empty1",
+      "modernvillagers:block/composter/empty2",
+      "modernvillagers:block/composter/empty3"
+    ]
+  },
+  "block.grindstone.use": {
+    "subtitle": "Grindstone used",
+    "sounds": [
+      "modernvillagers:block/grindstone/grindstone1",
+      "modernvillagers:block/grindstone/grindstone2",
+      "modernvillagers:block/grindstone/grindstone3"
+    ]
+  },
+  "block.smithing_table.use": {
+    "subtitle": "Smithing Table used",
+    "sounds": [
+      "modernvillagers:block/smithing_table/smithing_table1",
+      "modernvillagers:block/smithing_table/smithing_table2",
+      "modernvillagers:block/smithing_table/smithing_table3"
+    ]
+  },
+  "block.smoker.smoke": {
+    "subtitle": "Smoker crackles",
+    "sounds": [
+      "modernvillagers:block/smoker/smoker1",
+      "modernvillagers:block/smoker/smoker2",
+      "modernvillagers:block/smoker/smoker3",
+      "modernvillagers:block/smoker/smoker4",
+      "modernvillagers:block/smoker/smoker5"
+    ]
+  },
+  "block.blastfurnace.fire_crackle": {
+    "subtitle": "Blast Furnace crackles",
+    "sounds": [
+      "modernvillagers:block/blastfurnace/blastfurnace1",
+      "modernvillagers:block/blastfurnace/blastfurnace2",
+      "modernvillagers:block/blastfurnace/blastfurnace3",
+      "modernvillagers:block/blastfurnace/blastfurnace4",
+      "modernvillagers:block/blastfurnace/blastfurnace5"
+    ]
+  },
+  "item.book.put": {
+    "subtitle": "Book placed",
+    "sounds": [
+      "modernvillagers:item/book/close_put1",
+      "modernvillagers:item/book/close_put2"
+    ]
+  },
+  "item.book.page_turn": {
+    "subtitle": "Page rustles",
+    "sounds": [
+      "modernvillagers:item/book/open_flip1",
+      "modernvillagers:item/book/open_flip2",
+      "modernvillagers:item/book/open_flip3"
+    ]
+  },
+  "ui.cartography_table.take_result": {
+    "subtitle": "Map drawn",
+    "sounds": [
+      "modernvillagers:ui/cartography_table/drawmap1",
+      "modernvillagers:ui/cartography_table/drawmap2",
+      "modernvillagers:ui/cartography_table/drawmap3"
+    ]
+  },
+  "ui.loom.select_pattern": {
+    "subtitle": "Loom pattern selected",
+    "sounds": [
+      "modernvillagers:ui/loom/select_pattern1",
+      "modernvillagers:ui/loom/select_pattern2",
+      "modernvillagers:ui/loom/select_pattern3",
+      "modernvillagers:ui/loom/select_pattern4",
+      "modernvillagers:ui/loom/select_pattern5"
+    ]
+  },
+  "ui.loom.take_result": {
+    "subtitle": "Loom used",
+    "sounds": [
+      "modernvillagers:ui/loom/take_result1",
+      "modernvillagers:ui/loom/take_result2"
+    ]
+  },
+  "ui.stonecutter.take_result": {
+    "subtitle": "Stonecutter used",
+    "sounds": [
+      "modernvillagers:ui/stonecutter/cut1",
+      "modernvillagers:ui/stonecutter/cut2"
+    ]
+  },
+  "entity.villager.work_armorer": {
+    "subtitle": "Armorer works",
+    "sounds": [
+      "modernvillagers:block/blastfurnace/blastfurnace1",
+      "modernvillagers:block/blastfurnace/blastfurnace2",
+      "modernvillagers:block/smithing_table/smithing_table1"
+    ]
+  },
+  "entity.villager.work_butcher": {
+    "subtitle": "Butcher works",
+    "sounds": [
+      "modernvillagers:block/smoker/smoker1",
+      "modernvillagers:block/smoker/smoker2",
+      "modernvillagers:block/smoker/smoker3"
+    ]
+  },
+  "entity.villager.work_cartographer": {
+    "subtitle": "Cartographer works",
+    "sounds": [
+      "modernvillagers:ui/cartography_table/drawmap1",
+      "modernvillagers:ui/cartography_table/drawmap2",
+      "modernvillagers:ui/cartography_table/drawmap3"
+    ]
+  },
+  "entity.villager.work_farmer": {
+    "subtitle": "Farmer works",
+    "sounds": [
+      "modernvillagers:block/composter/fill1",
+      "modernvillagers:block/composter/fill_success1",
+      "modernvillagers:block/composter/fill_success2"
+    ]
+  },
+  "entity.villager.work_fisherman": {
+    "subtitle": "Fisherman works",
+    "sounds": [
+      "modernvillagers:block/barrel/open1",
+      "modernvillagers:block/barrel/open2",
+      "modernvillagers:block/barrel/close"
+    ]
+  },
+  "entity.villager.work_fletcher": {
+    "subtitle": "Fletcher works",
+    "sounds": [
+      "modernvillagers:ui/cartography_table/drawmap1",
+      "modernvillagers:block/smithing_table/smithing_table2"
+    ]
+  },
+  "entity.villager.work_librarian": {
+    "subtitle": "Librarian works",
+    "sounds": [
+      "modernvillagers:item/book/open_flip1",
+      "modernvillagers:item/book/open_flip2",
+      "modernvillagers:item/book/open_flip3",
+      "modernvillagers:item/book/close_put1"
+    ]
+  },
+  "entity.villager.work_mason": {
+    "subtitle": "Mason works",
+    "sounds": [
+      "modernvillagers:ui/stonecutter/cut1",
+      "modernvillagers:ui/stonecutter/cut2"
+    ]
+  },
+  "entity.villager.work_shepherd": {
+    "subtitle": "Shepherd works",
+    "sounds": [
+      "modernvillagers:ui/loom/take_result1",
+      "modernvillagers:ui/loom/take_result2",
+      "modernvillagers:ui/loom/select_pattern1"
+    ]
+  },
+  "entity.villager.work_toolsmith": {
+    "subtitle": "Toolsmith works",
+    "sounds": [
+      "modernvillagers:block/smithing_table/smithing_table1",
+      "modernvillagers:block/smithing_table/smithing_table2",
+      "modernvillagers:block/smithing_table/smithing_table3"
+    ]
+  },
+  "entity.villager.work_weaponsmith": {
+    "subtitle": "Weaponsmith works",
+    "sounds": [
+      "modernvillagers:block/grindstone/grindstone1",
+      "modernvillagers:block/grindstone/grindstone2",
+      "modernvillagers:block/grindstone/grindstone3"
+    ]
+  }
+}

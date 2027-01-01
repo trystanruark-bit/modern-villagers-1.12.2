@@ -1,0 +1,9 @@
+{
+    "textures":  {
+                     "front":  "modernvillagers:blocks/blast_furnace_front",
+                     "bottom":  "modernvillagers:blocks/blast_furnace_top",
+                     "top":  "modernvillagers:blocks/blast_furnace_top",
+                     "side":  "modernvillagers:blocks/blast_furnace_side"
+                 },
+    "parent":  "block/orientable"
+}

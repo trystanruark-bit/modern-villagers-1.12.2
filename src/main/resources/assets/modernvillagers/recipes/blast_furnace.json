@@ -1,0 +1,23 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stone",
+                          "data":  0
+                      },
+                "F":  {
+                          "item":  "minecraft:furnace"
+                      },
+                "I":  {
+                          "item":  "minecraft:iron_ingot"
+                      }
+            },
+    "pattern":  [
+                    "III",
+                    "IFI",
+                    "SSS"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:blast_furnace"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

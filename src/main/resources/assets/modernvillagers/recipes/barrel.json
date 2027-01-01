@@ -1,0 +1,21 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:wooden_slab",
+                          "data":  32767
+                      },
+                "P":  {
+                          "item":  "minecraft:planks",
+                          "data":  32767
+                      }
+            },
+    "pattern":  [
+                    "PSP",
+                    "P P",
+                    "PSP"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:barrel"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

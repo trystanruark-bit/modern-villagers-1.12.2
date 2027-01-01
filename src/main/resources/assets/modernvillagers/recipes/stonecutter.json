@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stone",
+                          "data":  0
+                      },
+                "I":  {
+                          "item":  "minecraft:iron_ingot"
+                      }
+            },
+    "pattern":  [
+                    " I ",
+                    "SSS"
+                ],
+    "result":  {
+                   "item":  "modernvillagers:stonecutter"
+               },
+    "type":  "minecraft:crafting_shaped"
+}
